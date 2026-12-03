@@ -7,6 +7,10 @@ contributing guidelines, coding style, security policy, licensing, and code of c
 
 ## Announcements
 
+* **2026-12-03** : Two new documentation sites: go-yaml and conformance-suites
+  * go-yaml is our new advanced YAML parser. We need a low-level API to manipulate YAML with less RAM.
+  * conformance-suites publishes extended test suites, generated from the JSON and the YAML grammar
+  * check out <https://go-openapi.github.io/go-yaml> and <https://go-openapi.github.io/conformance-suites>
 * **2026-06-22** : new community chat on discord
   * a new discord community channel is available to be notified of changes and support users
 

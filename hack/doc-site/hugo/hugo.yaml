@@ -137,10 +137,20 @@ menu:
       url: "https://go-openapi.github.io/testify"
       weight: 40
 
+    - name: "go-yaml documentation"
+      identifier: go-yaml
+      url: "https://go-openapi.github.io/go-yaml"
+      weight: 45
+
+    - name: "conformance suites documentation"
+      identifier: conformance suites
+      url: "https://go-openapi.github.io/conformance-suites"
+      weight: 50
+
     - name: "general documentation"
       identifier: github
       url: "https://github.com/go-openapi/doc-site"
-      weight: 45
+      weight: 99
 
 # Privacy settings
 privacy:
