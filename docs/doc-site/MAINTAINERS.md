@@ -174,6 +174,9 @@ that updates the different go.mod files _before_ pushing the desired git tag.
 
 Commits and tags pushed by the workflow bot are PGP-signed ("go-openapi[bot]").
 
+CI workflows start by copying `recommended.go.work.txt` as their local `go.work` file, so that module discovery
+and cross-modules dependencies are resolved smoothly.
+
 ## Standard documentation files
 
 Every go-openapi repository should include:

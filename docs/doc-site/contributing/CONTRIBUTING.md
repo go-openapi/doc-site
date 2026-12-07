@@ -129,6 +129,16 @@ go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest
 {{% /tab %}}
 {{< /tabs >}}
 
+**mono-repo setup**
+
+Some of our git repositories are configured as "go mono-repos", that is, a single git repository
+publishes several go modules.
+
+Such configurations need a local `go.work` file to work with the different modules.
+
+The `go.work` file is no longer part of the git tree: for a better developer's experience,
+we strongly suggst to copy the provided `recommended.go.work.txt` file as a local (gitignored) `go.work`.
+
 ### Conventions
 
 {{< tabs >}}
