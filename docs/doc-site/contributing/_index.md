@@ -5,4 +5,4 @@ weight: 1
 
 Guidelines for contributing to any go-openapi project.
 
-{{% children containerstyle="div" style="h3" description=true cards=true %}}
+{{% pages display="headings" headinglevel="3" description=true %}}

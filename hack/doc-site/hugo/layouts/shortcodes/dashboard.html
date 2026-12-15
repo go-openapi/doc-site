@@ -12,9 +12,9 @@
   When that file is missing (collection failed, non-fatal), we degrade to a
   notice rather than breaking the build.
 */ -}}
-{{- $data := .Site.Data.dashboard -}}
+{{- $data := hugo.Data.dashboard -}}
 {{- if or (not $data) (not $data.repos) -}}
-  {{- warnf "dashboard: no data at site.Data.dashboard — rendering 'unavailable' placeholder" -}}
+  {{- warnf "dashboard: no data at hugo.Data.dashboard — rendering 'unavailable' placeholder" -}}
   <p>The repository dashboard data is currently unavailable. It is refreshed daily; please check back later.</p>
 {{- else -}}
   {{- $tabs := slice

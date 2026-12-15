@@ -1,7 +1,7 @@
 baseURL: https://go-openapi.github.io/doc-site/
 title: go-openapi
 theme: hugo-relearn
-languageCode: en-us
+locale: en-us
 
 # Enable features
 enableEmoji: true
@@ -68,7 +68,8 @@ module:
 params:
   # Edit links - point to source content
   editURL: 'https://github.com/go-openapi/doc-site/edit/master/docs/doc-site/'
-  externalLinkTarget: _blank
+  links:
+    externalTarget: _blank
 
   # Repository info
   sourceRepository: 'https://github.com/go-openapi/doc-site'
