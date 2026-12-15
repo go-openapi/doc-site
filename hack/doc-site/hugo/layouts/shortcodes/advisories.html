@@ -18,9 +18,9 @@
   When the data file is missing (collection failed, non-fatal), we degrade to a
   notice rather than breaking the build.
 */ -}}
-{{- $data := .Site.Data.security -}}
+{{- $data := hugo.Data.security -}}
 {{- if or (not $data) (not $data.repos) -}}
-  {{- warnf "advisories: no data at site.Data.security — rendering 'unavailable' placeholder" -}}
+  {{- warnf "advisories: no data at hugo.Data.security — rendering 'unavailable' placeholder" -}}
   <p>The security data is currently unavailable. It is refreshed daily; please check back later.</p>
 {{- else -}}
 {{- $shown := where $data.repos "empty" false -}}

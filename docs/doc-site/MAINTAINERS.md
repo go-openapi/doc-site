@@ -4,13 +4,13 @@ description: Common practices for maintaining go-openapi repositories
 weight: 2
 ---
 
-{{% notice primary "TL;DR" "meteor" %}}
+{{% callout primary "TL;DR" "meteor" %}}
 > This guide covers the practices common to all go-openapi repositories:
 > CI/CD workflows, release procedures, dependency management, and tooling.
 >
 > Individual projects may document their repo structure and project-specific details
 > in their own `docs/MAINTAINERS.md`.
-{{% /notice %}}
+{{% /callout %}}
 
 ## Repo configuration
 

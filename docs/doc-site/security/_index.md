@@ -19,8 +19,11 @@ We keep as few of them as we can.
 >
 > We publish valid advisories on GitHub's global database of security advisories: <https://github.com/advisories>.
 >
-> For the moment however, **we have suspended the next natural step, which is to request a CVE**.
+> Advisories are published once we have released a fixed version.
 >
-> We'll get back to a regular workflow with CVE requests as soon as we've
-> stabilized the influx of reports that currently still need a lot of time
-> to triage.
+> Reporter are duly credited for their work on published advisories.
+>
+> We also credit advisory reporters for their work in our monthly newsletter, together with all contributors.
+>
+> **We have resumed the regular process of requesting a CVE after an advisory is published**.
+> However, we don't control the delay to get the CVE assigned, since this workflow is driven by github.

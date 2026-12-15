@@ -6,4 +6,4 @@ weight: 90
 
 Regular summarized updates from the go-openapi maintainers.
 
-{{% children containerstyle="div" style="h3" description=true cards=true %}}
+{{% pages display="list" style="h3" description=true %}}

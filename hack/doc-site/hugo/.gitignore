@@ -1,6 +1,7 @@
 public
 *.lock
 docs.yaml
+*.zip
 
 # Dashboard and security data are generated at build time (collect-dashboard job) and never committed.
 data/dashboard.json
