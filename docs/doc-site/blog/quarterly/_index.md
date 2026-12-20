@@ -6,4 +6,4 @@ weight: 90
 
 News, announcements, and updates from the go-openapi & go-swagger maintainers.
 
-{{% pages type="list" style="h3" description=true %}}
+{{% pages display="list" style="h3" description=true %}}
