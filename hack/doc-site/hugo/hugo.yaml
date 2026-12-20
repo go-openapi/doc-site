@@ -68,7 +68,7 @@ module:
 params:
   # Edit links - point to source content
   editURL: 'https://github.com/go-openapi/doc-site/edit/master/docs/doc-site/'
-  links:
+  link:
     externalTarget: _blank
 
   # Repository info
