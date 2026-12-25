@@ -65,7 +65,7 @@ jobs:
         name: go-openapi App token
         id: token-go-openapi
         continue-on-error: true
-        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@7668cf11fc8d478a9a91d4039cdf9d26f98981d8 # v1.5.0
+        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@b957e179672bff2e8288063356a5e0792d8e1b57 # v1.5.1
         with:
           enable-github-app: 'true'
           github-app-id: ${{ secrets.CI_BOT_APP_ID }}
@@ -75,7 +75,7 @@ jobs:
         name: go-swagger App token
         id: token-go-swagger
         continue-on-error: true
-        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@7668cf11fc8d478a9a91d4039cdf9d26f98981d8 # v1.5.0
+        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@b957e179672bff2e8288063356a5e0792d8e1b57 # v1.5.1
         with:
           enable-github-app: 'true'
           github-app-id: ${{ secrets.CI_BOT_APP_ID }}
@@ -207,7 +207,7 @@ jobs:
             --source ${{ github.workspace }}/hack/doc-site/hugo
       -
         name: Upload artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: hack/doc-site/hugo/public
 
