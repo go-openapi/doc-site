@@ -65,7 +65,7 @@ jobs:
         name: go-openapi App token
         id: token-go-openapi
         continue-on-error: true
-        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@b957e179672bff2e8288063356a5e0792d8e1b57 # v1.5.1
+        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@b78f9576eb704bdd15f37fd06bd874c648b21b46 # v1.6.0
         with:
           enable-github-app: 'true'
           github-app-id: ${{ secrets.CI_BOT_APP_ID }}
@@ -75,7 +75,7 @@ jobs:
         name: go-swagger App token
         id: token-go-swagger
         continue-on-error: true
-        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@b957e179672bff2e8288063356a5e0792d8e1b57 # v1.5.1
+        uses: go-openapi/gh-actions/ci-jobs/bot-credentials@b78f9576eb704bdd15f37fd06bd874c648b21b46 # v1.6.0
         with:
           enable-github-app: 'true'
           github-app-id: ${{ secrets.CI_BOT_APP_ID }}
